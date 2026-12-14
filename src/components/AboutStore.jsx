@@ -7,7 +7,6 @@ export default function AboutStore() {
     <section id="about" className="py-16 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          
           <div className="lg:col-span-5 grid grid-cols-1 gap-4">
             <div className="relative rounded-2xl overflow-hidden shadow-xl border border-amber-200 bg-slate-900 p-2">
               <img 
@@ -22,7 +21,7 @@ export default function AboutStore() {
           </div>
 
           <div className="lg:col-span-7 space-y-6">
-            <div className="inline-block text-xs font-bold text-sky-700 bg-sky-50 border border-sky-200 px-3 py-1 rounded-full uppercase tracking-wider">
+            <div className="inline-block text-xs font-bold text-orange-700 bg-orange-100 border border-orange-200 px-3 py-1 rounded-full uppercase tracking-wider">
               About The Store
             </div>
             

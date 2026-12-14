@@ -119,11 +119,11 @@ export default function Footer() {
               </a>
             </span>
             <span className="hidden sm:inline text-slate-700">•</span>
-            <p className="flex items-center gap-1">
+            {/* <p className="flex items-center gap-1">
               Crafted for Kids Fashion with{" "}
               <Heart className="w-3.5 h-3.5 text-red-500 fill-red-500" /> in
               Bihar
-            </p>
+            </p> */}
           </div>
         </div>
       </div>

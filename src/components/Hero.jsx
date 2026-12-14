@@ -20,7 +20,6 @@ export default function Hero() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div className="lg:col-span-7 space-y-6 text-center lg:text-left">
             <div className="inline-flex flex-wrap items-center justify-center gap-2 bg-orange-100/80 text-orange-800 px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold tracking-wide border border-orange-200 shadow-xs">
-              <Sparkles className="w-4 h-4 text-orange-600 shrink-0" />
               <span>✨ Best Kids Shop in Laukaha, Madhubani</span>
               <span className="text-orange-400 font-bold">•</span>
               <span className="text-orange-900 uppercase tracking-widest text-[11px] sm:text-xs">

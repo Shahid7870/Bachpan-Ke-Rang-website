@@ -8,7 +8,7 @@ export default function LocationContact() {
     <section id="contact" className="py-16 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-2xl mx-auto mb-12">
-          <span className="text-xs font-bold text-sky-700 uppercase tracking-widest">
+          <span className="text-xs font-bold text-orange-500 uppercase tracking-widest">
             Visit Our Store in Laukaha
           </span>
           <h2 className="text-3xl font-extrabold text-slate-900 mt-1 tracking-tight">
